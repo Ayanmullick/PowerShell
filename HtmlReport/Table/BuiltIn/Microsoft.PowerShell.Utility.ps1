@@ -1,6 +1,6 @@
 #HTML reporting
-Get-Process|select -First 2 -Property ProcessName,CPU,WS,Id | ConvertTo-Html -CssUri 'https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@master/test.css'|Out-File proc1.html;   Invoke-Item proc1.html  #Works
-Get-Process|select -First 2 -Property ProcessName,CPU,WS,Id | ConvertTo-Html -CssUri 'https://raw.githubusercontent.com/Ayanmullick/AzPaaS/master/test.css'|Out-File proc.html; Invoke-Item proc.html  #doesn't work since GitHub returns in type 'text/plain'
+Get-Process|select -First 2 -Property ProcessName,CPU,WS,Id | ConvertTo-Html -CssUri 'https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@main/AzFunctionsPSCss/test.css'|Out-File proc1.html;   Invoke-Item proc1.html  #Works
+Get-Process|select -First 2 -Property ProcessName,CPU,WS,Id | ConvertTo-Html -CssUri 'https://raw.githubusercontent.com/Ayanmullick/AzPaaS/main/AzFunctionsPSCss/test.css'|Out-File proc.html; Invoke-Item proc.html  #doesn't work since GitHub returns in type 'text/plain'
 #Acan add property too. However Title didn't work
 $vmList|ConvertTo-Html -Property AzVMname,Hostname,VMId,OSType,CreatedUTC,IP,Subscription,SubscriptionId,ResourceGroup,User,DeletedUTC,Operation -Title VMDeletion -Head $head
 

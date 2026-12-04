@@ -22,7 +22,7 @@ ConvertTo-EnhancedHTML -HTMLFragments $Services, $Services2 -CssUri styles2.css 
 
 
 $Process = Get-Process|select -Property ProcessName,CPU,WS,Id|ConvertTo-EnhancedHTMLFragment -As Table -PreContent "<h2>Dynamic Processes</h2>" -MakeTableDynamic
-ConvertTo-EnhancedHTML -HTMLFragments $Process -CssUri https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@master/styles2.css |Out-File proc.html; Invoke-Item proc.html
+ConvertTo-EnhancedHTML -HTMLFragments $Process -CssUri https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@main/AzFunctionsPSCss/styles2.css |Out-File proc.html; Invoke-Item proc.html
 
 
 
@@ -34,7 +34,7 @@ Using namespace System.Net
 param($Request, $TriggerMetadata)
 
 $a = Get-Process | Select ProcessName, ID, CPU, WS|ConvertTo-EnhancedHTMLFragment -As Table -MakeTableDynamic
-$body = [string](ConvertTo-EnhancedHTML -HTMLFragments $a -CssUri https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@master/test.css -Title Processes).replace("http://ajax","https://ajax")
+$body = [string](ConvertTo-EnhancedHTML -HTMLFragments $a -CssUri https://cdn.jsdelivr.net/gh/Ayanmullick/AzPaaS@main/AzFunctionsPSCss/test.css -Title Processes).replace("http://ajax","https://ajax")
 
 Push-OutputBinding -Name Response -Value ([HttpResponseContext]@{
     StatusCode = [HttpStatusCode]::OK
