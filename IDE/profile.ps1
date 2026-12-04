@@ -11,6 +11,6 @@ Set-PSReadLineOption -PredictionSource HistoryAndPlugin -PredictionViewStyle Lis
 
 #Installs Profile--->   Invoke-Expression (Invoke-WebRequest -UseBasicParsing http://bit.ly/ayanProfile)
 #                       iex (iwr -UseBasicParsing https://git.io/JtzUW)
-#       iex (iwr -UseBasicParsing https://raw.githubusercontent.com/Ayanmullick/PowerShell/refs/heads/master/IDE/profile.ps1)
+#       iex (iwr -UseBasicParsing https://raw.githubusercontent.com/Ayanmullick/PowerShell/refs/heads/main/IDE/profile.ps1)
 #Set-PSReadLineKeyHandler -Chord Ctrl+b -ScriptBlock {iex (iwr -UseBasicParsing https://git.io/JtzUW)} -Verbose
 #Set-PSReadLineKeyHandler -Chord Ctrl+b -ScriptBlock {iex (iwr -UseBasicParsing https://git.io/JtzUW);[Microsoft.PowerShell.PSConsoleReadLine]::AcceptLine()} -Verbose   

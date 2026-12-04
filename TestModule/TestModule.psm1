@@ -15,6 +15,6 @@ GitHub doesn't natively support downloading folders. One needs to download the f
 $Module = 'TestModule'
 $DestPath = "$([Environment]::GetFolderPath('MyDocuments'))\PowerShell\Modules\$Module"
 New-Item -ItemType Directory -Path $DestPath -Force -ErrorAction SilentlyContinue
-(New-Object Net.WebClient).DownloadFile("https://github.com/Ayanmullick/PowerShell/raw/refs/heads/master/$Module/$Module.psm1", "$DestPath\$Module.psm1")
+(New-Object Net.WebClient).DownloadFile("https://github.com/Ayanmullick/PowerShell/raw/refs/heads/main/$Module/$Module.psm1", "$DestPath\$Module.psm1")
 
 #>

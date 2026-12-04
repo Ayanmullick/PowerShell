@@ -14,7 +14,7 @@ This folder contains a Windows diagnostics dashboard built with PowerShell and P
 
 A committed sample report can be opened directly in a browser through an HTML viewer:
 
-[View the Windows diagnostics dashboard sample report](https://rawcdn.githack.com/Ayanmullick/PowerShell/refs/heads/master/HtmlReport/Dashboard/Windows-Diagnostics-Dashboard-repo-check.html)
+[View the Windows diagnostics dashboard sample report](https://rawcdn.githack.com/Ayanmullick/PowerShell/refs/heads/main/HtmlReport/Dashboard/Windows-Diagnostics-Dashboard-repo-check.html)
 
 This link points to the generated `Windows-Diagnostics-Dashboard-repo-check.html` file in this folder. Use it for a quick review when you do not want to clone the repository or run the dashboard script locally.
 
